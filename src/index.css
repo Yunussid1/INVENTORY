@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  table {
+    color: #000;
+  }
+
+  input,
+  select {
+    border: 1px solid #999;
+  }
+}
+
